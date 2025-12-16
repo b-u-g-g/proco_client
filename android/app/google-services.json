@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "990483552835",
+    "project_id": "proco-3d9fe",
+    "storage_bucket": "proco-3d9fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990483552835:android:9e25738abe6a8f9eb252f6",
+        "android_client_info": {
+          "package_name": "com.example.jobhub_v1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2hCvyfSl46WIU5lrQgsOOs99ARduYACI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
